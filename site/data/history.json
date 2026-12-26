@@ -1,0 +1,188 @@
+{
+ "points": [
+  {
+   "date": "2026-08-29",
+   "laliga": 0.6435,
+   "champions": 0.099,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-09-05",
+   "laliga": 0.7195,
+   "champions": 0.0835,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-09-12",
+   "laliga": 0.838,
+   "champions": 0.139,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-09-19",
+   "laliga": 0.855,
+   "champions": 0.133,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-09-26",
+   "laliga": 0.907,
+   "champions": 0.141,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-10-03",
+   "laliga": 0.9045,
+   "champions": 0.1515,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-10-10",
+   "laliga": 0.9025,
+   "champions": 0.1585,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-10-17",
+   "laliga": 0.9135,
+   "champions": 0.1945,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-10-24",
+   "laliga": 0.9085,
+   "champions": 0.1675,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-10-31",
+   "laliga": 0.789,
+   "champions": 0.151,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-11-07",
+   "laliga": 0.8305,
+   "champions": 0.1575,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-11-14",
+   "laliga": 0.821,
+   "champions": 0.155,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-11-21",
+   "laliga": 0.838,
+   "champions": 0.1485,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-11-28",
+   "laliga": 0.785,
+   "champions": 0.18,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-12-05",
+   "laliga": 0.9145,
+   "champions": 0.1745,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-12-12",
+   "laliga": 0.9415,
+   "champions": 0.2155,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-12-19",
+   "laliga": 0.9515,
+   "champions": 0.2555,
+   "copa_del_rey": null,
+   "supercopa": null,
+   "at_least_one": null
+  },
+  {
+   "date": "2026-12-21",
+   "laliga": 0.9438,
+   "champions": 0.2497,
+   "copa_del_rey": 0.4309,
+   "supercopa": 0.4201,
+   "at_least_one": 0.9861
+  },
+  {
+   "date": "2026-12-22",
+   "laliga": 0.9403,
+   "champions": 0.2511,
+   "copa_del_rey": 0.4286,
+   "supercopa": 0.4214,
+   "at_least_one": 0.9852
+  },
+  {
+   "date": "2026-12-23",
+   "laliga": 0.9384,
+   "champions": 0.2487,
+   "copa_del_rey": 0.4281,
+   "supercopa": 0.42,
+   "at_least_one": 0.9846
+  },
+  {
+   "date": "2026-12-24",
+   "laliga": 0.9383,
+   "champions": 0.2491,
+   "copa_del_rey": 0.4265,
+   "supercopa": 0.42,
+   "at_least_one": 0.9846
+  },
+  {
+   "date": "2026-12-25",
+   "laliga": 0.9402,
+   "champions": 0.2444,
+   "copa_del_rey": 0.4233,
+   "supercopa": 0.4204,
+   "at_least_one": 0.9849
+  },
+  {
+   "date": "2026-12-26",
+   "laliga": 0.9404,
+   "champions": 0.2496,
+   "copa_del_rey": 0.4226,
+   "supercopa": 0.419,
+   "at_least_one": 0.985
+  }
+ ]
+}

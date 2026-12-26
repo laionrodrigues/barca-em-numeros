@@ -1,0 +1,294 @@
+{
+ "teams": [
+  {
+   "name": "Real Madrid CF",
+   "played": 6,
+   "points": 18,
+   "p_top8": 1.0,
+   "p_top24": 1.0,
+   "p_win": 0.1632
+  },
+  {
+   "name": "FC Barcelona",
+   "played": 6,
+   "points": 15,
+   "p_top8": 0.9953,
+   "p_top24": 1.0,
+   "p_win": 0.2496
+  },
+  {
+   "name": "Paris Saint-Germain FC",
+   "played": 6,
+   "points": 14,
+   "p_top8": 0.9695,
+   "p_top24": 1.0,
+   "p_win": 0.1418
+  },
+  {
+   "name": "Como 1907",
+   "played": 6,
+   "points": 13,
+   "p_top8": 0.6718,
+   "p_top24": 1.0,
+   "p_win": 0.0552
+  },
+  {
+   "name": "Real Betis Balompié",
+   "played": 6,
+   "points": 13,
+   "p_top8": 0.4423,
+   "p_top24": 1.0,
+   "p_win": 0.0055
+  },
+  {
+   "name": "Borussia Dortmund",
+   "played": 6,
+   "points": 13,
+   "p_top8": 0.802,
+   "p_top24": 1.0,
+   "p_win": 0.0239
+  },
+  {
+   "name": "Liverpool FC",
+   "played": 6,
+   "points": 12,
+   "p_top8": 0.6325,
+   "p_top24": 1.0,
+   "p_win": 0.0173
+  },
+  {
+   "name": "Sporting Clube de Portugal",
+   "played": 6,
+   "points": 11,
+   "p_top8": 0.2721,
+   "p_top24": 0.9999,
+   "p_win": 0.0425
+  },
+  {
+   "name": "Arsenal FC",
+   "played": 6,
+   "points": 11,
+   "p_top8": 0.6077,
+   "p_top24": 1.0,
+   "p_win": 0.0688
+  },
+  {
+   "name": "Aston Villa FC",
+   "played": 6,
+   "points": 10,
+   "p_top8": 0.2315,
+   "p_top24": 0.9989,
+   "p_win": 0.01
+  },
+  {
+   "name": "Manchester City FC",
+   "played": 6,
+   "points": 10,
+   "p_top8": 0.2349,
+   "p_top24": 0.9977,
+   "p_win": 0.0251
+  },
+  {
+   "name": "Galatasaray SK",
+   "played": 6,
+   "points": 10,
+   "p_top8": 0.0602,
+   "p_top24": 0.9618,
+   "p_win": 0.0013
+  },
+  {
+   "name": "FC Internazionale Milano",
+   "played": 6,
+   "points": 9,
+   "p_top8": 0.4072,
+   "p_top24": 0.9902,
+   "p_win": 0.0388
+  },
+  {
+   "name": "FC Porto",
+   "played": 6,
+   "points": 9,
+   "p_top8": 0.2856,
+   "p_top24": 0.9784,
+   "p_win": 0.0513
+  },
+  {
+   "name": "Club Brugge KV",
+   "played": 6,
+   "points": 9,
+   "p_top8": 0.1028,
+   "p_top24": 0.8878,
+   "p_win": 0.002
+  },
+  {
+   "name": "Villarreal CF",
+   "played": 6,
+   "points": 9,
+   "p_top8": 0.0987,
+   "p_top24": 0.8827,
+   "p_win": 0.0028
+  },
+  {
+   "name": "Fenerbahçe SK",
+   "played": 6,
+   "points": 9,
+   "p_top8": 0.0245,
+   "p_top24": 0.67,
+   "p_win": 0.0
+  },
+  {
+   "name": "FC Bayern München",
+   "played": 6,
+   "points": 8,
+   "p_top8": 0.1217,
+   "p_top24": 0.9227,
+   "p_win": 0.0576
+  },
+  {
+   "name": "Club Atlético de Madrid",
+   "played": 6,
+   "points": 8,
+   "p_top8": 0.0333,
+   "p_top24": 0.8846,
+   "p_win": 0.0127
+  },
+  {
+   "name": "Manchester United FC",
+   "played": 6,
+   "points": 8,
+   "p_top8": 0.0062,
+   "p_top24": 0.5006,
+   "p_win": 0.0002
+  },
+  {
+   "name": "FK Shakhtar Donetsk",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0002,
+   "p_top24": 0.4634,
+   "p_win": 0.0005
+  },
+  {
+   "name": "LASK Linz",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0,
+   "p_top24": 0.2787,
+   "p_win": 0.0001
+  },
+  {
+   "name": "VfB Stuttgart",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0,
+   "p_top24": 0.5249,
+   "p_win": 0.0006
+  },
+  {
+   "name": "Viking FK",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0,
+   "p_top24": 0.4394,
+   "p_win": 0.0002
+  },
+  {
+   "name": "SSC Napoli",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0,
+   "p_top24": 0.7004,
+   "p_win": 0.0009
+  },
+  {
+   "name": "RB Leipzig",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0,
+   "p_top24": 0.6197,
+   "p_win": 0.002
+  },
+  {
+   "name": "Lille OSC",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0,
+   "p_top24": 0.6658,
+   "p_win": 0.0015
+  },
+  {
+   "name": "FK Bodø/Glimt",
+   "played": 6,
+   "points": 7,
+   "p_top8": 0.0,
+   "p_top24": 0.3159,
+   "p_win": 0.0001
+  },
+  {
+   "name": "AS Roma",
+   "played": 6,
+   "points": 6,
+   "p_top8": 0.0,
+   "p_top24": 0.6816,
+   "p_win": 0.0136
+  },
+  {
+   "name": "Racing Club de Lens",
+   "played": 6,
+   "points": 6,
+   "p_top8": 0.0,
+   "p_top24": 0.1246,
+   "p_win": 0.0002
+  },
+  {
+   "name": "PSV",
+   "played": 6,
+   "points": 5,
+   "p_top8": 0.0,
+   "p_top24": 0.432,
+   "p_win": 0.0107
+  },
+  {
+   "name": "SK Slavia Praha",
+   "played": 6,
+   "points": 4,
+   "p_top8": 0.0,
+   "p_top24": 0.0326,
+   "p_win": 0.0
+  },
+  {
+   "name": "PAE AEK",
+   "played": 6,
+   "points": 4,
+   "p_top8": 0.0,
+   "p_top24": 0.0301,
+   "p_win": 0.0
+  },
+  {
+   "name": "Feyenoord Rotterdam",
+   "played": 6,
+   "points": 3,
+   "p_top8": 0.0,
+   "p_top24": 0.0139,
+   "p_win": 0.0
+  },
+  {
+   "name": "Sabah FK",
+   "played": 6,
+   "points": 3,
+   "p_top8": 0.0,
+   "p_top24": 0.0017,
+   "p_win": 0.0
+  },
+  {
+   "name": "ŠK Slovan Bratislava",
+   "played": 6,
+   "points": 0,
+   "p_top8": 0.0,
+   "p_top24": 0.0,
+   "p_win": 0.0
+  }
+ ],
+ "stage": null,
+ "ties": []
+}

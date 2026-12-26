@@ -1,0 +1,24 @@
+==Matches==
+===Bracket===
+|2 February 2027 – [[Şükrü Saracoğlu Stadium|Istanbul]]|[[FC Barcelona|Barcelona]]||[[Atlético Madrid]]|
+===Semi-finals===
+{{Football box
+| id = Barcelona v Atlético Madrid
+| team1 = [[FC Barcelona|Barcelona]]
+| score = 2–2
+| penaltyscore = 3–5
+| team2 = [[Atlético Madrid]]
+}}
+----
+{{Football box
+| team1 =  [[Real Sociedad]]
+| score = 0–1
+| team2 = [[Real Madrid CF|Real Madrid]]
+}}
+===Final===
+{{Football box
+| team1 = [[FC Barcelona |Barcelona]] or [[Atlético Madrid |Atlético Madrid]]
+| score =
+| team2 = [[Real Sociedad| Real Sociedad]] or [[Real Madrid|Real Madrid]]
+}}
+==See also==

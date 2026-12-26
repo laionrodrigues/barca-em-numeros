@@ -1,0 +1,54 @@
+===Top goalscorers===
+{| class="wikitable" style="text-align:center;white-space:nowrap"
+!Rank
+!Player
+!Club
+!Goals<ref>{{cite web |title=La Liga Stats – Scorers |url=https://www.laliga.com/en-GB/stats/laliga-easports/scorers |publisher=La Liga |access-date=13 December 2026 }}</ref>
+|-
+|1
+|align="left"|{{#invoke:flag|icon|BRA}} [[Raphinha]]
+|align="left"|Barcelona
+|24
+|-
+|2
+|align="left"|{{#invoke:flag|icon|FRA}} [[Kylian Mbappé]]
+|align="left"|Real Madrid
+|17
+|-
+|3
+|align="left"|{{#invoke:flag|icon|MAR}} [[Yassir Zabiri]]
+|align="left"|Racing Santander
+|13
+|-
+|4
+|align="left"|{{#invoke:flag|icon|ESP}} [[Lamine Yamal]]
+|align="left"|Barcelona
+|12
+|-
+|rowspan="2"|5
+|align="left"|{{#invoke:flag|icon|CRO}} [[Ante Budimir]]
+|align="left"|Osasuna
+|rowspan="2"|10
+|-
+|align="left"|{{#invoke:flag|icon|ESP}} [[Fermín López]]
+|align="left"|Barcelona
+|-
+|rowspan="2"|7
+|align="left"|{{#invoke:flag|icon|ESP}} [[Roberto Fernández (footballer, born 2002)|Roberto Fernández]]
+|align="left"|Espanyol
+|rowspan="2"|9
+|-
+|align="left"|{{#invoke:flag|icon|ESP}} [[Adrián Niño]]
+|align="left"|Málaga
+|-
+|rowspan="5"|9
+|align="left"|{{#invoke:flag|icon|ARG}} [[Lucas Boyé]]
+|align="left"|Alavés
+|rowspan="5"|8
+|-
+|align="left"|{{#invoke:flag|icon|ESP}} [[Álex Grimaldo]]
+|align="left"|{{nobreak|Atlético Madrid}}
+|-
+|align="left"|{{#invoke:flag|icon|GEO}} [[Georges Mikautadze]]
+|align="left"|Villarreal
+|}

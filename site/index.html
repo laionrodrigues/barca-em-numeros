@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barça em Números</title>
+  <meta name="description" content="Previsões da temporada 2026-27 do Barcelona: preditor de partidas, chances de título e artilharia.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Barça em Números">
+  <meta property="og:description" content="Chances de título do Barcelona na temporada 2026-27, preditor de partidas e artilharia, atualizados todo dia por um modelo de Poisson.">
+  <meta property="og:url" content="https://laionrodrigues.github.io/barca-em-numeros/">
+  <meta property="og:image" content="https://laionrodrigues.github.io/barca-em-numeros/og.jpg">
+  <meta property="og:image:width" content="875">
+  <meta property="og:image:height" content="459">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <div class="brand">
+        <span class="stripes" aria-hidden="true"></span>
+        <div>
+          <h1 data-i18n="page_title">Barça em Números</h1>
+          <p class="tagline" data-i18n="tagline"></p>
+        </div>
+      </div>
+      <div class="masthead-side">
+        <p class="data-date" id="data-date"></p>
+        <button type="button" class="lang" id="lang-toggle"></button>
+      </div>
+    </div>
+    <nav class="wrap nav" aria-label="Seções">
+      <a href="#titulos" data-i18n="nav_titles"></a>
+      <a href="#partida" data-i18n="nav_match"></a>
+      <a href="#artilharia" data-i18n="nav_scorers"></a>
+      <a href="#acerto" data-i18n="nav_accuracy"></a>
+      <a href="#como-funciona" data-i18n="nav_how"></a>
+    </nav>
+  </header>
+
+  <p class="wrap banner" id="warning-banner" role="status" hidden></p>
+  <p class="wrap banner demo" id="demo-banner" data-i18n="demo_banner" hidden></p>
+
+  <main class="wrap">
+    <section id="titulos" aria-labelledby="titles-title">
+      <h2 id="titles-title" data-i18n="titles_title"></h2>
+      <p class="lead" data-i18n="titles_lead"></p>
+      <div id="titles"></div>
+      <h3 class="sub" data-i18n="evo_title"></h3>
+      <p class="note" data-i18n="evo_caption"></p>
+      <div id="evolution" class="chart"></div>
+      <p class="note" id="cups-note"></p>
+      <div class="tabs" role="tablist" id="comp-tabs">
+        <button type="button" role="tab" id="tab-liga" aria-controls="panel-liga" aria-selected="true" data-i18n="comp_laliga"></button>
+        <button type="button" role="tab" id="tab-cl" aria-controls="panel-cl" aria-selected="false" tabindex="-1" data-i18n="comp_champions"></button>
+        <button type="button" role="tab" id="tab-copa" aria-controls="panel-copa" aria-selected="false" tabindex="-1" data-i18n="comp_copa"></button>
+        <button type="button" role="tab" id="tab-super" aria-controls="panel-super" aria-selected="false" tabindex="-1" data-i18n="comp_supercopa"></button>
+      </div>
+      <div role="tabpanel" id="panel-liga" aria-labelledby="tab-liga" tabindex="0">
+        <h3 data-i18n="points_hist_title"></h3>
+        <p class="note"><span data-i18n="points_hist_caption"></span> <span id="hist-now"></span></p>
+        <div id="points-hist" class="hist"></div>
+        <h3 data-i18n="league_table_title"></h3>
+        <div id="league" class="table-wrap"></div>
+      </div>
+      <div role="tabpanel" id="panel-cl" aria-labelledby="tab-cl" tabindex="0" hidden>
+        <h3 data-i18n="cl_table_title"></h3>
+        <p class="note" data-i18n="cl_caption"></p>
+        <div id="champions" class="table-wrap"></div>
+      </div>
+      <div role="tabpanel" id="panel-copa" aria-labelledby="tab-copa" tabindex="0" hidden>
+        <div id="copa_del_rey"></div>
+      </div>
+      <div role="tabpanel" id="panel-super" aria-labelledby="tab-super" tabindex="0" hidden>
+        <div id="supercopa"></div>
+      </div>
+    </section>
+
+    <section id="proximos" aria-labelledby="next-title">
+      <h2 id="next-title" data-i18n="next_title"></h2>
+      <div id="next-matches"></div>
+    </section>
+
+    <section id="partida" class="predictor" aria-labelledby="match-title">
+      <h2 id="match-title" data-i18n="match_title"></h2>
+      <p class="lead" data-i18n="match_lead"></p>
+      <div class="pickers" id="pickers">
+        <div class="picker">
+          <span data-i18n="team_a_label"></span>
+          <output id="team-a" class="fixed-team">Barça</output>
+        </div>
+        <span class="vs" aria-hidden="true">×</span>
+        <label class="picker">
+          <span data-i18n="team_b_label"></span>
+          <select id="team-b"></select>
+        </label>
+        <label class="picker venue">
+          <span data-i18n="venue_label"></span>
+          <select id="venue">
+            <option value="a" data-i18n="venue_home_a"></option>
+            <option value="b" data-i18n="venue_home_b"></option>
+            <option value="n" data-i18n="venue_neutral"></option>
+          </select>
+        </label>
+      </div>
+      <div id="prediction" aria-live="polite"></div>
+    </section>
+
+    <section id="artilharia" aria-labelledby="scorers-title">
+      <h2 id="scorers-title" data-i18n="scorers_title"></h2>
+      <p class="lead" data-i18n="scorers_lead"></p>
+      <div id="scorers" class="table-wrap"></div>
+    </section>
+
+    <section id="acerto" aria-labelledby="accuracy-title">
+      <h2 id="accuracy-title" data-i18n="bt_title"></h2>
+      <p class="lead" data-i18n="bt_lead"></p>
+      <div id="backtest"></div>
+    </section>
+
+    <section id="como-funciona" aria-labelledby="how-title">
+      <h2 id="how-title" data-i18n="how_title"></h2>
+      <dl class="how">
+        <div><dt data-i18n="how_strength_title"></dt><dd data-i18n="how_strength"></dd></div>
+        <div><dt data-i18n="how_match_title"></dt><dd data-i18n="how_match"></dd></div>
+        <div><dt data-i18n="how_league_title"></dt><dd data-i18n="how_league"></dd></div>
+        <div><dt data-i18n="how_cups_title"></dt><dd data-i18n="how_cups"></dd></div>
+        <div><dt data-i18n="how_scorers_title"></dt><dd data-i18n="how_scorers"></dd></div>
+        <div><dt data-i18n="how_any_title"></dt><dd data-i18n="how_any"></dd></div>
+        <div><dt data-i18n="how_limits_title"></dt><dd data-i18n="how_limits"></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p data-i18n="fan_notice"></p>
+      <p data-i18n="footer_data"></p>
+      <p><a id="repo-link" href="https://github.com/laionrodrigues/barca-em-numeros" data-i18n="footer_repo"></a> · <span data-i18n="footer_made"></span></p>
+    </div>
+  </footer>
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+</body>
+</html>

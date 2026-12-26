@@ -1,0 +1,114 @@
+{
+ "players": [
+  {
+   "player": "Raphinha",
+   "club": "Barcelona",
+   "goals": 24,
+   "team": "FC Barcelona",
+   "exp_final": 50.685,
+   "p10": 44.0,
+   "p90": 57.0,
+   "p_pichichi": 0.9854
+  },
+  {
+   "player": "Kylian Mbappé",
+   "club": "Real Madrid",
+   "goals": 17,
+   "team": "Real Madrid CF",
+   "exp_final": 35.8306,
+   "p10": 30.0,
+   "p90": 42.0,
+   "p_pichichi": 0.0143
+  },
+  {
+   "player": "Yassir Zabiri",
+   "club": "Racing Santander",
+   "goals": 13,
+   "team": "Real Racing Club de Santander",
+   "exp_final": 28.9857,
+   "p10": 24.0,
+   "p90": 34.0,
+   "p_pichichi": 0.0003
+  },
+  {
+   "player": "Lamine Yamal",
+   "club": "Barcelona",
+   "goals": 12,
+   "team": "FC Barcelona",
+   "exp_final": 25.2988,
+   "p10": 21.0,
+   "p90": 30.0,
+   "p_pichichi": 0.0
+  },
+  {
+   "player": "Ante Budimir",
+   "club": "Osasuna",
+   "goals": 10,
+   "team": "CA Osasuna",
+   "exp_final": 22.3501,
+   "p10": 18.0,
+   "p90": 27.0,
+   "p_pichichi": 0.0
+  },
+  {
+   "player": "Fermín López",
+   "club": "Barcelona",
+   "goals": 10,
+   "team": "FC Barcelona",
+   "exp_final": 21.0891,
+   "p10": 17.0,
+   "p90": 25.0,
+   "p_pichichi": 0.0
+  },
+  {
+   "player": "Roberto Fernández",
+   "club": "Espanyol",
+   "goals": 9,
+   "team": "RCD Espanyol de Barcelona",
+   "exp_final": 20.0869,
+   "p10": 16.0,
+   "p90": 24.0,
+   "p_pichichi": 0.0
+  },
+  {
+   "player": "Adrián Niño",
+   "club": "Málaga",
+   "goals": 9,
+   "team": "Málaga CF",
+   "exp_final": 20.1163,
+   "p10": 16.0,
+   "p90": 24.0,
+   "p_pichichi": 0.0
+  },
+  {
+   "player": "Lucas Boyé",
+   "club": "Alavés",
+   "goals": 8,
+   "team": "Deportivo Alavés",
+   "exp_final": 17.854,
+   "p10": 14.0,
+   "p90": 22.0,
+   "p_pichichi": 0.0
+  },
+  {
+   "player": "Álex Grimaldo",
+   "club": "Atlético Madrid",
+   "goals": 8,
+   "team": "Club Atlético de Madrid",
+   "exp_final": 16.9229,
+   "p10": 13.0,
+   "p90": 21.0,
+   "p_pichichi": 0.0
+  },
+  {
+   "player": "Georges Mikautadze",
+   "club": "Villarreal",
+   "goals": 8,
+   "team": "Villarreal CF",
+   "exp_final": 17.8916,
+   "p10": 14.0,
+   "p90": 22.0,
+   "p_pichichi": 0.0
+  }
+ ]
+}

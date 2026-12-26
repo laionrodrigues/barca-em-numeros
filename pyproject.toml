@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "barca-em-numeros"
+version = "0.1.0"
+description = "Season forecasts for FC Barcelona: match predictor, title odds and top-scorer race"
+requires-python = ">=3.13"
+dependencies = ["numpy", "scipy", "requests"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

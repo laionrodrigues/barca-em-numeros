@@ -1,0 +1,20 @@
+{"competition": {"code": "PD"}, "matches": [
+ {"utcDate": "2026-08-16T19:00:00Z", "status": "FINISHED", "matchday": 1, "stage": "REGULAR_SEASON",
+  "homeTeam": {"name": "FC Barcelona", "shortName": "Barça"}, "awayTeam": {"name": "Real Madrid CF", "shortName": "Real Madrid"},
+  "score": {"fullTime": {"home": 2, "away": 1}}},
+ {"utcDate": "2026-08-17T17:00:00Z", "status": "AWARDED", "matchday": 1, "stage": "REGULAR_SEASON",
+  "homeTeam": {"name": "Sevilla FC", "shortName": "Sevilla"}, "awayTeam": {"name": "CA Osasuna", "shortName": "Osasuna"},
+  "score": {"fullTime": {"home": 3, "away": 0}}},
+ {"utcDate": "2026-08-23T19:00:00Z", "status": "POSTPONED", "matchday": 2, "stage": "REGULAR_SEASON",
+  "homeTeam": {"name": "Real Madrid CF", "shortName": "Real Madrid"}, "awayTeam": {"name": "Sevilla FC", "shortName": "Sevilla"},
+  "score": {"fullTime": {"home": null, "away": null}}},
+ {"utcDate": "2027-01-10T20:00:00Z", "status": "TIMED", "matchday": 19, "stage": "REGULAR_SEASON",
+  "homeTeam": {"name": "CA Osasuna", "shortName": "Osasuna"}, "awayTeam": {"name": "FC Barcelona", "shortName": "Barça"},
+  "score": {"fullTime": {"home": null, "away": null}}},
+ {"utcDate": "2026-09-01T19:00:00Z", "status": "CANCELLED", "matchday": 3, "stage": "REGULAR_SEASON",
+  "homeTeam": {"name": "FC Barcelona", "shortName": "Barça"}, "awayTeam": {"name": "Sevilla FC", "shortName": "Sevilla"},
+  "score": {"fullTime": {"home": null, "away": null}}},
+ {"utcDate": "2026-09-02T19:00:00Z", "status": "FINISHED", "matchday": 3, "stage": "REGULAR_SEASON",
+  "homeTeam": {"name": "CA Osasuna", "shortName": "Osasuna"}, "awayTeam": {"name": "Real Madrid CF", "shortName": "Real Madrid"},
+  "score": {"fullTime": {"home": null, "away": null}}}
+]}

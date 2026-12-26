@@ -1,0 +1,164 @@
+{
+ "copa_del_rey": {
+  "ties": [
+   {
+    "home": "CF Rayo Majadahonda",
+    "away": "Club Atlético de Madrid",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.2472
+   },
+   {
+    "home": "Antequera CF",
+    "away": "Real Sociedad de Fútbol",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.4075
+   },
+   {
+    "home": "Athletic Club",
+    "away": "RC Deportivo La Coruña",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.6756
+   },
+   {
+    "home": "CE Europa",
+    "away": "Real Madrid CF",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.1282
+   },
+   {
+    "home": "CD Castellón",
+    "away": "Real Betis Balompié",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.3151
+   },
+   {
+    "home": "CD Tenerife",
+    "away": "Sevilla FC",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.3443
+   },
+   {
+    "home": "Sporting de Gijón",
+    "away": "FC Barcelona",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.0922
+   },
+   {
+    "home": "Valencia CF",
+    "away": "Deportivo Alavés",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.5051
+   }
+  ],
+  "teams": [
+   {
+    "name": "FC Barcelona",
+    "p_win": 0.4226
+   },
+   {
+    "name": "Real Madrid CF",
+    "p_win": 0.3134
+   },
+   {
+    "name": "Club Atlético de Madrid",
+    "p_win": 0.0911
+   },
+   {
+    "name": "Real Betis Balompié",
+    "p_win": 0.0448
+   },
+   {
+    "name": "Athletic Club",
+    "p_win": 0.0343
+   },
+   {
+    "name": "Sevilla FC",
+    "p_win": 0.0285
+   },
+   {
+    "name": "Deportivo Alavés",
+    "p_win": 0.0191
+   },
+   {
+    "name": "Real Sociedad de Fútbol",
+    "p_win": 0.014
+   },
+   {
+    "name": "Valencia CF",
+    "p_win": 0.013
+   },
+   {
+    "name": "RC Deportivo La Coruña",
+    "p_win": 0.0075
+   },
+   {
+    "name": "CD Tenerife",
+    "p_win": 0.003
+   },
+   {
+    "name": "CD Castellón",
+    "p_win": 0.0022
+   },
+   {
+    "name": "Antequera CF",
+    "p_win": 0.0019
+   },
+   {
+    "name": "CE Europa",
+    "p_win": 0.0018
+   },
+   {
+    "name": "CF Rayo Majadahonda",
+    "p_win": 0.0015
+   },
+   {
+    "name": "Sporting de Gijón",
+    "p_win": 0.0013
+   }
+  ]
+ },
+ "supercopa": {
+  "ties": [
+   {
+    "home": "FC Barcelona",
+    "away": "Club Atlético de Madrid",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.7027
+   },
+   {
+    "home": "Real Sociedad de Fútbol",
+    "away": "Real Madrid CF",
+    "legs": 1,
+    "winner": null,
+    "p_home": 0.163
+   }
+  ],
+  "teams": [
+   {
+    "name": "Real Madrid CF",
+    "p_win": 0.437
+   },
+   {
+    "name": "FC Barcelona",
+    "p_win": 0.419
+   },
+   {
+    "name": "Club Atlético de Madrid",
+    "p_win": 0.1176
+   },
+   {
+    "name": "Real Sociedad de Fútbol",
+    "p_win": 0.0264
+   }
+  ]
+ }
+}
