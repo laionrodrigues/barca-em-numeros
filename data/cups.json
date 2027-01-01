@@ -1,0 +1,21 @@
+{
+  "copa_del_rey": {
+    "page": "2026–27 Copa del Rey",
+    "draw": "random",
+    "rounds": [
+      {"name": "Round of 32", "legs": 1, "neutral": false, "host": "lower_division"},
+      {"name": "Round of 16", "legs": 1, "neutral": false, "host": "lower_division"},
+      {"name": "Quarter-finals", "legs": 1, "neutral": false, "host": "lower_division"},
+      {"name": "Semi-finals", "legs": 2, "neutral": false},
+      {"name": "Final", "legs": 1, "neutral": true}
+    ]
+  },
+  "supercopa": {
+    "page": "2027 Supercopa de España",
+    "draw": "fixed",
+    "rounds": [
+      {"name": "Semi-finals", "legs": 1, "neutral": true},
+      {"name": "Final", "legs": 1, "neutral": true}
+    ]
+  }
+}

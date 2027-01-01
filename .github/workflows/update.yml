@@ -1,0 +1,78 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 06:00 UTC, after the European evening matches
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit the new data
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - name: Install
+        run: pip install -e ".[test]"
+      - name: Test
+        run: |
+          python -m pytest -q
+          node --test "tests/js/*.test.mjs"
+      - name: Build data
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: python -m barca.build
+      - name: Commit new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          if git diff --cached --quiet; then
+            echo "No data changes"
+          elif [ "$(git log -1 --format=%an)" = "github-actions[bot]" ]; then
+            # the last commit is yesterday's data: replace it, so data does not pile up one commit a day
+            base=$(git rev-parse HEAD)
+            git commit --amend --no-edit --date=now
+            if ! git push --force-with-lease=main:"$base" origin HEAD:main; then
+              # main moved while the build ran: undo the replacement and add a normal commit on top
+              git reset --soft "$base"
+              git commit -m "data: daily update [skip ci]"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          else
+            git commit -m "data: daily update [skip ci]"
+            git pull --rebase origin main  # main may have moved while the build ran
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

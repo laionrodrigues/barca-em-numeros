@@ -1,0 +1,240 @@
+{
+ "teams": [
+  {
+   "name": "FC Barcelona",
+   "played": 18,
+   "points": 51,
+   "exp_points": 98.817,
+   "p_title": 0.941,
+   "p_top4": 1.0,
+   "p_relegation": 0.0,
+   "short": "Barça"
+  },
+  {
+   "name": "Real Madrid CF",
+   "played": 18,
+   "points": 43,
+   "exp_points": 88.2557,
+   "p_title": 0.0587,
+   "p_top4": 0.9999,
+   "p_relegation": 0.0,
+   "short": "Real Madrid"
+  },
+  {
+   "name": "Club Atlético de Madrid",
+   "played": 18,
+   "points": 38,
+   "exp_points": 75.9655,
+   "p_title": 0.0003,
+   "p_top4": 0.9741,
+   "p_relegation": 0.0,
+   "short": "Atleti"
+  },
+  {
+   "name": "Real Betis Balompié",
+   "played": 17,
+   "points": 31,
+   "exp_points": 64.4139,
+   "p_title": 0.0,
+   "p_top4": 0.4674,
+   "p_relegation": 0.0,
+   "short": "Real Betis"
+  },
+  {
+   "name": "Sevilla FC",
+   "played": 17,
+   "points": 29,
+   "exp_points": 59.5474,
+   "p_title": 0.0,
+   "p_top4": 0.1704,
+   "p_relegation": 0.0,
+   "short": "Sevilla FC"
+  },
+  {
+   "name": "Athletic Club",
+   "played": 17,
+   "points": 27,
+   "exp_points": 58.139,
+   "p_title": 0.0,
+   "p_top4": 0.1238,
+   "p_relegation": 0.0,
+   "short": "Athletic"
+  },
+  {
+   "name": "Villarreal CF",
+   "played": 17,
+   "points": 27,
+   "exp_points": 60.3557,
+   "p_title": 0.0,
+   "p_top4": 0.2211,
+   "p_relegation": 0.0,
+   "short": "Villarreal"
+  },
+  {
+   "name": "Real Sociedad de Fútbol",
+   "played": 18,
+   "points": 25,
+   "exp_points": 51.8971,
+   "p_title": 0.0,
+   "p_top4": 0.0128,
+   "p_relegation": 0.0036,
+   "short": "Real Sociedad"
+  },
+  {
+   "name": "Deportivo Alavés",
+   "played": 17,
+   "points": 24,
+   "exp_points": 52.8343,
+   "p_title": 0.0,
+   "p_top4": 0.0259,
+   "p_relegation": 0.0028,
+   "short": "Alavés"
+  },
+  {
+   "name": "RCD Espanyol de Barcelona",
+   "played": 17,
+   "points": 21,
+   "exp_points": 47.9008,
+   "p_title": 0.0,
+   "p_top4": 0.0032,
+   "p_relegation": 0.0176,
+   "short": "Espanyol"
+  },
+  {
+   "name": "Rayo Vallecano de Madrid",
+   "played": 17,
+   "points": 21,
+   "exp_points": 45.6481,
+   "p_title": 0.0,
+   "p_top4": 0.0007,
+   "p_relegation": 0.051,
+   "short": "Rayo Vallecano"
+  },
+  {
+   "name": "Real Racing Club de Santander",
+   "played": 17,
+   "points": 21,
+   "exp_points": 42.6999,
+   "p_title": 0.0,
+   "p_top4": 0.0001,
+   "p_relegation": 0.1346,
+   "short": "Santander"
+  },
+  {
+   "name": "RC Deportivo La Coruña",
+   "played": 17,
+   "points": 19,
+   "exp_points": 43.9886,
+   "p_title": 0.0,
+   "p_top4": 0.0003,
+   "p_relegation": 0.0862,
+   "short": "Deportivo"
+  },
+  {
+   "name": "CA Osasuna",
+   "played": 17,
+   "points": 19,
+   "exp_points": 40.8741,
+   "p_title": 0.0,
+   "p_top4": 0.0,
+   "p_relegation": 0.21,
+   "short": "Osasuna"
+  },
+  {
+   "name": "Valencia CF",
+   "played": 17,
+   "points": 17,
+   "exp_points": 43.8613,
+   "p_title": 0.0,
+   "p_top4": 0.0001,
+   "p_relegation": 0.0887,
+   "short": "Valencia"
+  },
+  {
+   "name": "Getafe CF",
+   "played": 17,
+   "points": 16,
+   "exp_points": 37.1757,
+   "p_title": 0.0,
+   "p_top4": 0.0,
+   "p_relegation": 0.455,
+   "short": "Getafe"
+  },
+  {
+   "name": "RC Celta de Vigo",
+   "played": 17,
+   "points": 14,
+   "exp_points": 40.9208,
+   "p_title": 0.0,
+   "p_top4": 0.0001,
+   "p_relegation": 0.1899,
+   "short": "Celta"
+  },
+  {
+   "name": "Levante UD",
+   "played": 17,
+   "points": 13,
+   "exp_points": 37.239,
+   "p_title": 0.0,
+   "p_top4": 0.0001,
+   "p_relegation": 0.4162,
+   "short": "Levante"
+  },
+  {
+   "name": "Elche CF",
+   "played": 17,
+   "points": 12,
+   "exp_points": 38.1422,
+   "p_title": 0.0,
+   "p_top4": 0.0,
+   "p_relegation": 0.3492,
+   "short": "Elche"
+  },
+  {
+   "name": "Málaga CF",
+   "played": 17,
+   "points": 5,
+   "exp_points": 21.491,
+   "p_title": 0.0,
+   "p_top4": 0.0,
+   "p_relegation": 0.9952,
+   "short": "Málaga"
+  }
+ ],
+ "focus": {
+  "team": "FC Barcelona",
+  "points_dist": {
+   "78": 0.0002,
+   "81": 0.0001,
+   "82": 0.0003,
+   "83": 0.0005,
+   "84": 0.0009,
+   "85": 0.0018,
+   "86": 0.0034,
+   "87": 0.0043,
+   "88": 0.0079,
+   "89": 0.0114,
+   "90": 0.0126,
+   "91": 0.0193,
+   "92": 0.0303,
+   "93": 0.0355,
+   "94": 0.0475,
+   "95": 0.0587,
+   "96": 0.0657,
+   "97": 0.0747,
+   "98": 0.0835,
+   "99": 0.0828,
+   "100": 0.0841,
+   "101": 0.0813,
+   "102": 0.0689,
+   "103": 0.065,
+   "104": 0.0529,
+   "105": 0.0348,
+   "106": 0.0318,
+   "107": 0.0173,
+   "108": 0.0104,
+   "109": 0.0099,
+   "111": 0.0022
+  }
+ }
+}

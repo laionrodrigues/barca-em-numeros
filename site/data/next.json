@@ -1,0 +1,31 @@
+{
+ "matches": [
+  {
+   "date": "2027-01-02T20:00:00+00:00",
+   "competition": "PD",
+   "home": "RCD Espanyol de Barcelona",
+   "away": "FC Barcelona",
+   "p_home": 0.1425,
+   "p_draw": 0.18,
+   "p_away": 0.6776
+  },
+  {
+   "date": "2027-01-10T20:00:00+00:00",
+   "competition": "PD",
+   "home": "CA Osasuna",
+   "away": "FC Barcelona",
+   "p_home": 0.0902,
+   "p_draw": 0.1286,
+   "p_away": 0.7813
+  },
+  {
+   "date": "2027-01-17T15:15:00+00:00",
+   "competition": "PD",
+   "home": "FC Barcelona",
+   "away": "Elche CF",
+   "p_home": 0.8424,
+   "p_draw": 0.0996,
+   "p_away": 0.058
+  }
+ ]
+}

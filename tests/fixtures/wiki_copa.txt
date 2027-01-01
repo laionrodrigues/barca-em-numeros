@@ -1,0 +1,41 @@
+==Round of 32==
+===Matches===
+{{football box collapsible
+|date=15 December 2026
+|team1='''[[Zamora CF|Zamora]] (3)'''
+|score=0–3
+|team2=[[Real Betis]] (1)
+|goals1=
+|goals2={{goal|12}} <ref>{{cite web|url=x}}</ref>
+}}
+{{football box collapsible
+|date=16 December 2026
+|team1=[[CD Tenerife|Tenerife]] (2)
+|score=1–1
+|aet=yes
+|penaltyscore=4–2
+|team2=[[CA Osasuna|Osasuna]] (1)
+}}
+==Round of 16==
+=== Draw ===
+Pots, notes and a table that are not matches.
+===Matches===
+{{football box collapsible
+|date=5–7 January 2027
+|team1=[[CF Rayo Majadahonda|Rayo Majadahonda]] (3)
+|score=
+|team2=[[Atlético Madrid]] (1)
+}}
+{{football box collapsible
+|date=5–7 January 2027
+|team1=[[CD Tenerife|Tenerife]] (2)
+|score= 
+|team2=[[FC Barcelona|Barcelona]] (1)
+}}
+==Quarter-finals==
+==Top scorers==
+{{football box collapsible
+|team1=[[Sevilla FC|Sevilla]] (1)
+|score=9–0
+|team2=[[Málaga CF|Málaga]] (1)
+}}

@@ -1,0 +1,1329 @@
+{
+ "mu": 0.2761,
+ "home_adv": 0.1781,
+ "default_team": {
+  "attack": -0.2472,
+  "defence": -0.2083
+ },
+ "teams": {
+  "1. FC Heidenheim 1846": {
+   "attack": -0.0742,
+   "defence": -0.169,
+   "short": "Heidenheim",
+   "competitions": []
+  },
+  "1. FC Köln": {
+   "attack": -0.0085,
+   "defence": -0.0132,
+   "short": "1. FC Köln",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "1. FC Union Berlin": {
+   "attack": -0.2357,
+   "defence": -0.2473,
+   "short": "Union Berlin",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "1. FSV Mainz 05": {
+   "attack": 0.0595,
+   "defence": -0.144,
+   "short": "Mainz",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "AC Milan": {
+   "attack": 0.1467,
+   "defence": 0.2689,
+   "short": "Milan",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "AC Monza": {
+   "attack": 0.1307,
+   "defence": -0.1399,
+   "short": "Monza",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "AC Pisa 1909": {
+   "attack": -0.3252,
+   "defence": -0.1989,
+   "short": "AC Pisa",
+   "competitions": []
+  },
+  "ACF Fiorentina": {
+   "attack": -0.1007,
+   "defence": -0.1043,
+   "short": "Fiorentina",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "ADO Den Haag": {
+   "attack": -0.1589,
+   "defence": -0.2155,
+   "short": "Den Haag",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "AFC Ajax": {
+   "attack": 0.2266,
+   "defence": 0.2278,
+   "short": "Ajax",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "AFC Bournemouth": {
+   "attack": 0.0328,
+   "defence": 0.1441,
+   "short": "Bournemouth",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "AJ Auxerre": {
+   "attack": -0.1763,
+   "defence": -0.0787,
+   "short": "Auxerre",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "AS Monaco FC": {
+   "attack": 0.1075,
+   "defence": 0.0129,
+   "short": "Monaco",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "AS Roma": {
+   "attack": 0.3536,
+   "defence": 0.2353,
+   "short": "Roma",
+   "competitions": [
+    "CL",
+    "SA"
+   ]
+  },
+  "AVS": {
+   "attack": -0.2249,
+   "defence": -0.1266,
+   "short": "AVS",
+   "competitions": []
+  },
+  "AZ": {
+   "attack": 0.1272,
+   "defence": 0.0896,
+   "short": "AZ",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "Académico de Viseu FC": {
+   "attack": -0.0182,
+   "defence": -0.0105,
+   "short": "Acad. Viseu",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Angers SCO": {
+   "attack": -0.3229,
+   "defence": -0.1848,
+   "short": "Angers SCO",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Arsenal FC": {
+   "attack": 0.2707,
+   "defence": 0.4665,
+   "short": "Arsenal",
+   "competitions": [
+    "CL",
+    "PL"
+   ]
+  },
+  "Aston Villa FC": {
+   "attack": 0.2511,
+   "defence": 0.0853,
+   "short": "Aston Villa",
+   "competitions": [
+    "CL",
+    "PL"
+   ]
+  },
+  "Atalanta BC": {
+   "attack": 0.1306,
+   "defence": 0.0076,
+   "short": "Atalanta",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Athletic Club": {
+   "attack": 0.0477,
+   "defence": 0.1091,
+   "short": "Athletic",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Bayer 04 Leverkusen": {
+   "attack": 0.3142,
+   "defence": 0.1102,
+   "short": "Leverkusen",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "Bologna FC 1909": {
+   "attack": -0.0157,
+   "defence": 0.1723,
+   "short": "Bologna",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Borussia Dortmund": {
+   "attack": 0.1493,
+   "defence": 0.2948,
+   "short": "Dortmund",
+   "competitions": [
+    "BL1",
+    "CL"
+   ]
+  },
+  "Borussia Mönchengladbach": {
+   "attack": -0.0875,
+   "defence": -0.2052,
+   "short": "M'gladbach",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "Brentford FC": {
+   "attack": 0.1592,
+   "defence": 0.2213,
+   "short": "Brentford",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Brighton & Hove Albion FC": {
+   "attack": 0.2015,
+   "defence": 0.4005,
+   "short": "Brighton Hove",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Burnley FC": {
+   "attack": -0.1484,
+   "defence": -0.1516,
+   "short": "Burnley",
+   "competitions": []
+  },
+  "CA Osasuna": {
+   "attack": -0.1856,
+   "defence": -0.0821,
+   "short": "Osasuna",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "CD Nacional": {
+   "attack": -0.2223,
+   "defence": -0.0345,
+   "short": "CD Nacional",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "CD Santa Clara": {
+   "attack": -0.0502,
+   "defence": 0.2349,
+   "short": "Santa Clara",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "CD Tondela": {
+   "attack": -0.227,
+   "defence": -0.0647,
+   "short": "Tondela",
+   "competitions": []
+  },
+  "CF Estrela da Amadora": {
+   "attack": -0.0851,
+   "defence": -0.1815,
+   "short": "Amadora",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "CS Marítimo": {
+   "attack": -0.2229,
+   "defence": -0.2462,
+   "short": "Marítimo",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Cagliari Calcio": {
+   "attack": -0.3371,
+   "defence": 0.0692,
+   "short": "Cagliari",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Casa Pia AC": {
+   "attack": -0.3329,
+   "defence": -0.0825,
+   "short": "Casa Pia",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Chelsea FC": {
+   "attack": 0.258,
+   "defence": -0.0124,
+   "short": "Chelsea",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Club Atlético de Madrid": {
+   "attack": 0.269,
+   "defence": 0.2231,
+   "short": "Atleti",
+   "competitions": [
+    "CL",
+    "PD"
+   ]
+  },
+  "Club Brugge KV": {
+   "attack": 0.2241,
+   "defence": -0.0418,
+   "short": "Club Brugge",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "Como 1907": {
+   "attack": 0.2624,
+   "defence": 0.425,
+   "short": "Como 1907",
+   "competitions": [
+    "CL",
+    "SA"
+   ]
+  },
+  "Coventry City FC": {
+   "attack": -0.1324,
+   "defence": -0.3038,
+   "short": "Coventry City",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Crystal Palace FC": {
+   "attack": -0.0667,
+   "defence": -0.1743,
+   "short": "Crystal Palace",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Deportivo Alavés": {
+   "attack": 0.0328,
+   "defence": 0.0219,
+   "short": "Alavés",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "ES Troyes AC": {
+   "attack": -0.1945,
+   "defence": -0.0736,
+   "short": "Troyes",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Eintracht Frankfurt": {
+   "attack": 0.0658,
+   "defence": -0.1861,
+   "short": "Frankfurt",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "Elche CF": {
+   "attack": -0.1582,
+   "defence": -0.0056,
+   "short": "Elche",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Everton FC": {
+   "attack": -0.1473,
+   "defence": 0.0762,
+   "short": "Everton",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "FC Alverca": {
+   "attack": -0.0912,
+   "defence": 0.0256,
+   "short": "Alverca",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "FC Arouca": {
+   "attack": -0.0937,
+   "defence": 0.096,
+   "short": "Arouca",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "FC Augsburg": {
+   "attack": 0.1976,
+   "defence": -0.1253,
+   "short": "Augsburg",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "FC Barcelona": {
+   "attack": 0.7478,
+   "defence": 0.2868,
+   "short": "Barça",
+   "competitions": [
+    "CL",
+    "PD"
+   ]
+  },
+  "FC Bayern München": {
+   "attack": 0.5978,
+   "defence": 0.1724,
+   "short": "Bayern",
+   "competitions": [
+    "BL1",
+    "CL"
+   ]
+  },
+  "FC Famalicão": {
+   "attack": 0.0426,
+   "defence": 0.0311,
+   "short": "Famalicão",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "FC Groningen": {
+   "attack": 0.1999,
+   "defence": -0.1806,
+   "short": "Groningen",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "FC Internazionale Milano": {
+   "attack": 0.5227,
+   "defence": 0.1092,
+   "short": "Inter",
+   "competitions": [
+    "CL",
+    "SA"
+   ]
+  },
+  "FC København": {
+   "attack": 0.0255,
+   "defence": -0.098,
+   "short": "København",
+   "competitions": []
+  },
+  "FC Lorient": {
+   "attack": -0.1196,
+   "defence": 0.242,
+   "short": "Lorient",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "FC Metz": {
+   "attack": -0.1957,
+   "defence": -0.256,
+   "short": "FC Metz",
+   "competitions": []
+  },
+  "FC Nantes": {
+   "attack": -0.2511,
+   "defence": 0.0177,
+   "short": "Nantes",
+   "competitions": []
+  },
+  "FC Porto": {
+   "attack": 0.3615,
+   "defence": 0.3708,
+   "short": "Porto",
+   "competitions": [
+    "CL",
+    "PPL"
+   ]
+  },
+  "FC Schalke 04": {
+   "attack": -0.3085,
+   "defence": -0.0129,
+   "short": "Schalke",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "FC St. Pauli 1910": {
+   "attack": -0.293,
+   "defence": -0.07,
+   "short": "St. Pauli",
+   "competitions": []
+  },
+  "FC Twente '65": {
+   "attack": 0.2808,
+   "defence": 0.2287,
+   "short": "Twente",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "FC Utrecht": {
+   "attack": 0.0402,
+   "defence": -0.1969,
+   "short": "Utrecht",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "FC Volendam": {
+   "attack": -0.221,
+   "defence": -0.0073,
+   "short": "Volendam",
+   "competitions": []
+  },
+  "FK Bodø/Glimt": {
+   "attack": -0.0225,
+   "defence": -0.0265,
+   "short": "Bodø/Glimt",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "FK Kairat": {
+   "attack": -0.0461,
+   "defence": -0.1125,
+   "short": "FK Kairat",
+   "competitions": []
+  },
+  "FK Shakhtar Donetsk": {
+   "attack": -0.1005,
+   "defence": 0.2667,
+   "short": "Shaktar",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "Fenerbahçe SK": {
+   "attack": 0.0583,
+   "defence": -0.1086,
+   "short": "Fenerbahçe",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "Feyenoord Rotterdam": {
+   "attack": 0.2829,
+   "defence": -0.102,
+   "short": "Feyenoord",
+   "competitions": [
+    "CL",
+    "DED"
+   ]
+  },
+  "Fortuna Sittard": {
+   "attack": -0.1264,
+   "defence": -0.03,
+   "short": "Sittard",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "Frosinone Calcio": {
+   "attack": 0.3877,
+   "defence": -0.2809,
+   "short": "Frosinone",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Fulham FC": {
+   "attack": -0.1964,
+   "defence": 0.0318,
+   "short": "Fulham",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "GD Estoril Praia": {
+   "attack": -0.1695,
+   "defence": -0.1316,
+   "short": "Estoril Praia",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Galatasaray SK": {
+   "attack": 0.1569,
+   "defence": -0.0126,
+   "short": "Galatasaray",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "Genoa CFC": {
+   "attack": -0.2367,
+   "defence": -0.0008,
+   "short": "Genoa",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Getafe CF": {
+   "attack": -0.4906,
+   "defence": 0.1404,
+   "short": "Getafe",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Gil Vicente FC": {
+   "attack": -0.1443,
+   "defence": 0.1938,
+   "short": "Gil Vicente",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Girona FC": {
+   "attack": -0.1429,
+   "defence": 0.0847,
+   "short": "Girona",
+   "competitions": []
+  },
+  "Go Ahead Eagles": {
+   "attack": -0.0128,
+   "defence": -0.1483,
+   "short": "Go Ahead",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "Hamburger SV": {
+   "attack": -0.2129,
+   "defence": -0.102,
+   "short": "HSV",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "Hellas Verona FC": {
+   "attack": -0.3462,
+   "defence": -0.0338,
+   "short": "Verona",
+   "competitions": []
+  },
+  "Heracles Almelo": {
+   "attack": -0.2421,
+   "defence": -0.305,
+   "short": "Heracles",
+   "competitions": []
+  },
+  "Hull City AFC": {
+   "attack": -0.0255,
+   "defence": 0.1303,
+   "short": "Hull City",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Ipswich Town FC": {
+   "attack": -0.2174,
+   "defence": -0.2546,
+   "short": "Ipswich Town",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Juventus FC": {
+   "attack": 0.152,
+   "defence": 0.2656,
+   "short": "Juventus",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "LASK Linz": {
+   "attack": 0.1166,
+   "defence": -0.1042,
+   "short": "LASK",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "Le Havre AC": {
+   "attack": -0.2314,
+   "defence": -0.0946,
+   "short": "Le Havre",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Le Mans FC": {
+   "attack": -0.0851,
+   "defence": -0.0507,
+   "short": "Le Mans",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Leeds United FC": {
+   "attack": 0.0588,
+   "defence": 0.312,
+   "short": "Leeds United",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Levante UD": {
+   "attack": -0.0676,
+   "defence": -0.1082,
+   "short": "Levante",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Lille OSC": {
+   "attack": -0.1144,
+   "defence": 0.2358,
+   "short": "Lille",
+   "competitions": [
+    "CL",
+    "FL1"
+   ]
+  },
+  "Liverpool FC": {
+   "attack": 0.2987,
+   "defence": 0.1722,
+   "short": "Liverpool",
+   "competitions": [
+    "CL",
+    "PL"
+   ]
+  },
+  "Manchester City FC": {
+   "attack": 0.337,
+   "defence": 0.2282,
+   "short": "Man City",
+   "competitions": [
+    "CL",
+    "PL"
+   ]
+  },
+  "Manchester United FC": {
+   "attack": 0.164,
+   "defence": -0.046,
+   "short": "Man United",
+   "competitions": [
+    "CL",
+    "PL"
+   ]
+  },
+  "Moreirense FC": {
+   "attack": -0.1471,
+   "defence": -0.0911,
+   "short": "Moreirense",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Málaga CF": {
+   "attack": -0.2244,
+   "defence": -0.3938,
+   "short": "Málaga",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "NAC Breda": {
+   "attack": -0.193,
+   "defence": -0.0665,
+   "short": "NAC",
+   "competitions": []
+  },
+  "NEC": {
+   "attack": 0.1279,
+   "defence": 0.0374,
+   "short": "NEC",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "Newcastle United FC": {
+   "attack": 0.1562,
+   "defence": 0.0799,
+   "short": "Newcastle",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Nottingham Forest FC": {
+   "attack": -0.0581,
+   "defence": 0.1179,
+   "short": "Nottingham",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "OGC Nice": {
+   "attack": -0.0416,
+   "defence": -0.0159,
+   "short": "Nice",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Olympique Lyonnais": {
+   "attack": 0.0155,
+   "defence": 0.1634,
+   "short": "Olympique Lyon",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Olympique de Marseille": {
+   "attack": 0.2048,
+   "defence": 0.0725,
+   "short": "Marseille",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "PAE AEK": {
+   "attack": 0.0471,
+   "defence": -0.1702,
+   "short": "PAE AEK",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "PAE Olympiakos SFP": {
+   "attack": -0.0397,
+   "defence": 0.0876,
+   "short": "Olympiakos",
+   "competitions": []
+  },
+  "PEC Zwolle": {
+   "attack": -0.2455,
+   "defence": -0.1084,
+   "short": "Zwolle",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "PSV": {
+   "attack": 0.5014,
+   "defence": 0.1616,
+   "short": "PSV",
+   "competitions": [
+    "CL",
+    "DED"
+   ]
+  },
+  "Paphos FC": {
+   "attack": -0.0411,
+   "defence": 0.0489,
+   "short": "Paphos FC",
+   "competitions": []
+  },
+  "Paris FC": {
+   "attack": 0.0007,
+   "defence": 0.2101,
+   "short": "Paris FC",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Paris Saint-Germain FC": {
+   "attack": 0.5209,
+   "defence": 0.3711,
+   "short": "PSG",
+   "competitions": [
+    "CL",
+    "FL1"
+   ]
+  },
+  "Parma Calcio 1913": {
+   "attack": -0.3951,
+   "defence": -0.0093,
+   "short": "Parma",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Qarabağ Ağdam FK": {
+   "attack": 0.0336,
+   "defence": -0.2387,
+   "short": "Qarabağ Ağdam",
+   "competitions": []
+  },
+  "RB Leipzig": {
+   "attack": 0.3327,
+   "defence": -0.009,
+   "short": "RB Leipzig",
+   "competitions": [
+    "BL1",
+    "CL"
+   ]
+  },
+  "RC Celta de Vigo": {
+   "attack": -0.1841,
+   "defence": 0.1479,
+   "short": "Celta",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "RC Deportivo La Coruña": {
+   "attack": -0.1333,
+   "defence": -0.0253,
+   "short": "Deportivo",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "RC Strasbourg Alsace": {
+   "attack": 0.0817,
+   "defence": -0.0984,
+   "short": "Strasbourg",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "RCD Espanyol de Barcelona": {
+   "attack": -0.1812,
+   "defence": 0.1691,
+   "short": "Espanyol",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "RCD Mallorca": {
+   "attack": -0.0362,
+   "defence": 0.0107,
+   "short": "Mallorca",
+   "competitions": []
+  },
+  "Racing Club de Lens": {
+   "attack": 0.2057,
+   "defence": -0.0776,
+   "short": "RC Lens",
+   "competitions": [
+    "CL",
+    "FL1"
+   ]
+  },
+  "Rayo Vallecano de Madrid": {
+   "attack": -0.1358,
+   "defence": -0.0073,
+   "short": "Rayo Vallecano",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Real Betis Balompié": {
+   "attack": 0.1325,
+   "defence": 0.1196,
+   "short": "Real Betis",
+   "competitions": [
+    "CL",
+    "PD"
+   ]
+  },
+  "Real Madrid CF": {
+   "attack": 0.5524,
+   "defence": 0.3716,
+   "short": "Real Madrid",
+   "competitions": [
+    "CL",
+    "PD"
+   ]
+  },
+  "Real Oviedo": {
+   "attack": -0.2966,
+   "defence": -0.0137,
+   "short": "Real Oviedo",
+   "competitions": []
+  },
+  "Real Racing Club de Santander": {
+   "attack": 0.018,
+   "defence": -0.3086,
+   "short": "Santander",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Real Sociedad de Fútbol": {
+   "attack": 0.1138,
+   "defence": -0.1606,
+   "short": "Real Sociedad",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Rio Ave FC": {
+   "attack": -0.2062,
+   "defence": -0.2251,
+   "short": "Rio Ave",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Royale Union Saint-Gilloise": {
+   "attack": -0.0506,
+   "defence": 0.0032,
+   "short": "Union SG",
+   "competitions": []
+  },
+  "SBV Excelsior": {
+   "attack": -0.0787,
+   "defence": -0.1671,
+   "short": "Excelsior",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "SC Cambuur-Leeuwarden": {
+   "attack": 0.1637,
+   "defence": -0.2257,
+   "short": "Cambuur",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "SC Freiburg": {
+   "attack": 0.1284,
+   "defence": 0.1209,
+   "short": "Freiburg",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "SC Heerenveen": {
+   "attack": 0.1412,
+   "defence": 0.1526,
+   "short": "Heerenveen",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "SC Paderborn 07": {
+   "attack": -0.0264,
+   "defence": -0.0542,
+   "short": "SC Paderborn",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "SK Slavia Praha": {
+   "attack": 0.0308,
+   "defence": -0.1071,
+   "short": "Slavia Praha",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "SS Lazio": {
+   "attack": 0.238,
+   "defence": 0.2307,
+   "short": "Lazio",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "SSC Napoli": {
+   "attack": 0.048,
+   "defence": 0.163,
+   "short": "Napoli",
+   "competitions": [
+    "CL",
+    "SA"
+   ]
+  },
+  "SV 07 Elversberg": {
+   "attack": 0.1799,
+   "defence": -0.1634,
+   "short": "Elversberg",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "SV Werder Bremen": {
+   "attack": -0.0409,
+   "defence": -0.0549,
+   "short": "Bremen",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "Sabah FK": {
+   "attack": -0.0439,
+   "defence": -0.2641,
+   "short": "Sabah FK",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "Sevilla FC": {
+   "attack": 0.0933,
+   "defence": 0.0496,
+   "short": "Sevilla FC",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Sparta Rotterdam": {
+   "attack": -0.0601,
+   "defence": -0.3022,
+   "short": "Sparta",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "Sport Lisboa e Benfica": {
+   "attack": 0.5187,
+   "defence": 0.298,
+   "short": "SL Benfica",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Sporting Clube de Braga": {
+   "attack": 0.1365,
+   "defence": 0.1412,
+   "short": "Braga",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "Sporting Clube de Portugal": {
+   "attack": 0.3584,
+   "defence": 0.2833,
+   "short": "Sporting CP",
+   "competitions": [
+    "CL",
+    "PPL"
+   ]
+  },
+  "Stade Brestois 29": {
+   "attack": 0.0063,
+   "defence": 0.0357,
+   "short": "Brest",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Stade Rennais FC 1901": {
+   "attack": 0.3228,
+   "defence": -0.1979,
+   "short": "Stade Rennais",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "Sunderland AFC": {
+   "attack": -0.2044,
+   "defence": 0.0894,
+   "short": "Sunderland",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "TSG 1899 Hoffenheim": {
+   "attack": 0.1524,
+   "defence": -0.0543,
+   "short": "Hoffenheim",
+   "competitions": [
+    "BL1"
+   ]
+  },
+  "Telstar 1963": {
+   "attack": -0.0656,
+   "defence": -0.1276,
+   "short": "Telstar",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "Torino FC": {
+   "attack": -0.0379,
+   "defence": -0.0493,
+   "short": "Torino",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Tottenham Hotspur FC": {
+   "attack": -0.0708,
+   "defence": 0.1801,
+   "short": "Tottenham",
+   "competitions": [
+    "PL"
+   ]
+  },
+  "Toulouse FC": {
+   "attack": -0.0188,
+   "defence": 0.0649,
+   "short": "Toulouse",
+   "competitions": [
+    "FL1"
+   ]
+  },
+  "US Cremonese": {
+   "attack": -0.2535,
+   "defence": -0.046,
+   "short": "Cremonese",
+   "competitions": []
+  },
+  "US Lecce": {
+   "attack": -0.33,
+   "defence": -0.0946,
+   "short": "Lecce",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "US Sassuolo Calcio": {
+   "attack": -0.0463,
+   "defence": -0.1332,
+   "short": "Sassuolo",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Udinese Calcio": {
+   "attack": -0.1282,
+   "defence": -0.0783,
+   "short": "Udinese",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "Valencia CF": {
+   "attack": -0.159,
+   "defence": 0.0624,
+   "short": "Valencia",
+   "competitions": [
+    "PD"
+   ]
+  },
+  "Venezia FC": {
+   "attack": -0.3646,
+   "defence": -0.057,
+   "short": "Venezia FC",
+   "competitions": [
+    "SA"
+   ]
+  },
+  "VfB Stuttgart": {
+   "attack": 0.0964,
+   "defence": 0.0209,
+   "short": "Stuttgart",
+   "competitions": [
+    "BL1",
+    "CL"
+   ]
+  },
+  "VfL Wolfsburg": {
+   "attack": -0.0833,
+   "defence": -0.146,
+   "short": "Wolfsburg",
+   "competitions": []
+  },
+  "Viking FK": {
+   "attack": 0.1535,
+   "defence": -0.1021,
+   "short": "Viking",
+   "competitions": [
+    "CL"
+   ]
+  },
+  "Villarreal CF": {
+   "attack": 0.2247,
+   "defence": 0.0273,
+   "short": "Villarreal",
+   "competitions": [
+    "CL",
+    "PD"
+   ]
+  },
+  "Vitória SC": {
+   "attack": -0.1811,
+   "defence": 0.1273,
+   "short": "Vitória SC",
+   "competitions": [
+    "PPL"
+   ]
+  },
+  "West Ham United FC": {
+   "attack": -0.0294,
+   "defence": -0.0169,
+   "short": "West Ham",
+   "competitions": []
+  },
+  "Willem II Tilburg": {
+   "attack": -0.3614,
+   "defence": -0.3374,
+   "short": "Willem II",
+   "competitions": [
+    "DED"
+   ]
+  },
+  "Wolverhampton Wanderers FC": {
+   "attack": -0.2703,
+   "defence": -0.0666,
+   "short": "Wolverhampton",
+   "competitions": []
+  },
+  "ŠK Slovan Bratislava": {
+   "attack": -0.356,
+   "defence": -0.4184,
+   "short": "Sl. Bratislava",
+   "competitions": [
+    "CL"
+   ]
+  }
+ }
+}
